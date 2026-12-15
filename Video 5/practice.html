@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Top Level Window</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+            background: #e0f7fa;
+        }
+
+        iframe {
+            width: 100%;
+            border: 3px solid #006064;
+        }
+        
+    </style>
+</head>
+
+<body>
+
+    <h1>1. TOP LEVEL (Main Browser Window)</h1>
+    <p>This is the outermost page.</p>
+
+    <!-- MIDDLE FRAME (Level 2) -->
+    <iframe height="350" srcdoc="
+    <body style='font-family: sans-serif; padding: 15px; background: #fff9c4;'>
+      <h2>2. PARENT LEVEL (Middle Frame)</h2>
+      <p>I am inside the Top Level.</p>
+        <a href=&quot;https://google.com&quot; target=&quot;_parent&quot;>Open in _parent</a>
+                 <a href=&quot;https://google.com&quot; target=&quot;_self&quot;>Open in _self</a> | 
+        <!-- INNERMOST FRAME (Level 3) -->
+      <iframe width='100%' height='180' style='border: 3px solid #f57f17;' srcdoc='
+        <body style=&quot;font-family: sans-serif; padding: 15px; background: #ffcdd2;&quot;>
+          <h3>3. INNERMOST FRAME (Where you click)</h3>
+          
+          <a href=&quot;https://google.com&quot; target=&quot;_self&quot;>Open in _self</a> | 
+          <a href=&quot;https://google.com&quot; target=&quot;_parent&quot;>Open in _parent</a> | 
+          <a href=&quot;https://google.com&quot; target=&quot;_top&quot;>Open in _top</a>
+        </body>
+      '></iframe>
+
+    </body>
+  "></iframe>
+
+</body>
+
+</html>
+
+i
+w
