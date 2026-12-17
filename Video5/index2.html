@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+  <head>
+    <title>CLS Demo</title>
+  </head>
+  <body>
+    <h1>CLS Demonstration</h1>
+    <img src="https://picsum.photos/400">
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iusto doloribus sint quo facilis facere, modi atque dignissimos sapiente dolor, vero commodi illum similique quos reprehenderit nesciunt veritatis fugiat? Id maxime doloribus dolor odio ad!</p>
+    <p><a href="http://www.google.com">Google</a></p>
+    <script>
+      console.log("Hello World");
+      document.addEventListener("DOMContentLoaded", (e) => {
+        console.log("Dom content loaded");
+      });
+      window.addEventListener("pageshow", (e) => {
+        console.log("Show : ", e.persisted);
+        console.log("Page show");
+      });
+      window.addEventListener("pagehide", (e) => {
+        console.log("Hide : ", e.persisted);
+        console.log("Page hide");
+        navigator.sendBeacon('/log-exit', 'User left the page');
+      });
+    </script>
+  </body>
+</html>
