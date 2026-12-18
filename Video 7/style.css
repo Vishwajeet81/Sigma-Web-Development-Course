@@ -1,0 +1,40 @@
+/* p{
+    background-color: rgb(23, 228, 198);
+}
+
+a{
+    background-color: rgb(255, 9, 9);
+}
+
+div{
+    background-color: yellow;
+} */
+
+/* Practice stylesheet  */
+
+h1{
+    background-color: yellow;
+}
+
+form{
+    background-color: cyan;
+}
+input{
+    background-color: red;
+}
+
+label{
+    background-color: yellow;
+}
+
+div{
+    background-color: hotpink;
+}
+
+select{
+    background-color: blue;
+}
+
+option{
+    background-color: purple;
+}
