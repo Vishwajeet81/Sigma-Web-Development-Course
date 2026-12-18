@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pure Semantic HTML5 Example</title>
+</head>
+<body>
+
+  <!-- Top introductory banner & navigation -->
+  <header>
+    <h1>The Daily Tech Blog</h1>
+    <p>Exploring clean web standards and modern design.</p>
+    
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Primary unique content of the page -->
+  <main>
+    
+    <!-- Thematic grouping of content -->
+    <section id="articles">
+      <h2>Latest Posts</h2>
+
+      <!-- Self-contained, syndicatable composition -->
+      <article>
+        <header>
+          <h3>Why Semantic HTML Matters</h3>
+          <p>Published on <time datetime="2026-12-18">December 18, 2026</time> by <address>Jane Doe</address></p>
+        </header>
+
+        <p>Semantic HTML gives meaning to web content rather than just presentation. Screen readers and search engines rely on these tags to understand page structure.</p>
+
+        <!-- Self-contained media with a caption -->
+        <figure>
+          <img src="semantic-diagram.png" alt="Diagram comparing div soup to semantic HTML tags" width="600" height="300">
+          <figcaption>Figure 1: Semantic tags clearly define document landmarks.</figcaption>
+        </figure>
+
+        <p>Using elements like <mark>article</mark> and <mark>nav</mark> improves accessibility out of the box.</p>
+
+        <!-- Interactive disclosure widget -->
+        <details>
+          <summary>This is summary</summary>
+          <ul>
+            <li>Better SEO rankings</li>
+            <li>Improved screen-reader accessibility</li>
+            <li>Easier code maintenance</li>
+          </ul>
+        </details>
+<input type="range">
+        <footer>
+          <p>Tags: HTML5, Accessibility, Web Standards</p>
+        </footer>
+      </article>
+    </section>
+
+    <!-- Tangentially related sidebar content -->
+    <aside aria-label="Related Resources">
+      <h2>Popular Resources</h2>
+      <ul>
+        <li><a href="#guide">HTML5 Element Reference</a></li>
+        <li><a href="#wcag">Web Accessibility Guidelines</a></li>
+      </ul>
+    </aside>
+
+  </main>
+
+  <!-- Bottom copyright and contact info -->
+  <footer>
+    <p>&copy; 2026 The Daily Tech Blog. All rights reserved.</p>
+    <address>
+      Contact us at <a href="mailto:editor@example.com">editor@example.com</a>
+    </address>
+  </footer>
+
+</body>
+</html>
