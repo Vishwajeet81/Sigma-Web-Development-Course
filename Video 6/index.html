@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms - Let's learn it</title>
+  </head>
+  <body>
+    <h1>This is my sample form</h1>
+    <form action="post">
+      <div>
+        <label for="username">Enter your Username</label>
+        <input
+          type="text"
+          id="username"
+          placeholder="Enter your username"
+          name="username"
+          value="Vishwajeet Bera"
+        />
+      </div>
+
+      <div>
+        <label for="male">Male</label>
+        <input type="radio" name="gender" value="male" id="male" />
+        <label for="male">Female</label>
+        <input type="radio" name="gender" value="female" id="female" />
+      </div>
+
+      <textarea
+        name="comment"
+        rows="4"
+        cols="50"
+        placeholder="Leave your review!" required
+      autofocus></textarea>
+      <div>
+        <input type="checkbox" name="subscribe" id="subscribe" /><label
+          for="subscribe"
+          >Check the news letter</label
+        >
+      </div>
+
+      <div>
+        <select name="fruits">
+          <option value="apple">Apple</option>
+          <option value="banana">Banana</option>
+          <option value="cherry">Cherry</option>
+        </select>
+        <input type="text" pattern="[a-zA-Z0-9]+" required>
+      </div>
+      <input type="submit" value="Submit">
+    </form>
+  </body>
+</html>
